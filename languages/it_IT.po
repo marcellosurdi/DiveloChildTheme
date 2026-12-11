@@ -1,0 +1,341 @@
+# Copyright (C) 2026 Marcello Surdi
+# This file is distributed under the same license as the Divelo Child theme.
+msgid ""
+msgstr ""
+"Project-Id-Version: Divelo Child 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/divelo-child\n"
+"POT-Creation-Date: 2026-12-11T11:32:24+00:00\n"
+"PO-Revision-Date: 2026-12-11 12:32+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+"X-Domain: divelo-child\n"
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Small"
+msgstr "Piccolo"
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Medium"
+msgstr "Medio"
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Large"
+msgstr "Grande"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "Piccolo"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr "Medio"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Default"
+msgstr "Predefinito"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "Grande"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra large"
+msgstr "Molto grande"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Oswald"
+msgstr "Oswald"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Raleway"
+msgstr "Raleway"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Caption"
+msgstr "Testo didascalia"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Secondary text"
+msgstr "Testo secondario"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Body"
+msgstr "Testo base"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading 3"
+msgstr "Titolo 3"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading 2"
+msgstr "Titolo 2"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading 1"
+msgstr "Titolo 1"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display heading"
+msgstr "Titolo d'impatto"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Editorial Heading"
+msgstr "Titolo editoriale"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Base"
+msgstr "Base"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr "Contrasto"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Accento"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Secondary accent"
+msgstr "Accento secondario"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Accent contrast"
+msgstr "Contrasto accento"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Grey 100"
+msgstr "Grigio 100"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Grey 300"
+msgstr "Grigio 300"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Grey 500"
+msgstr "Grigio 500"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Grey 700"
+msgstr "Grigio 700"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Grey 900"
+msgstr "Grigio 900"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Notice"
+msgstr "Nota"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Notice contrast"
+msgstr "Contrasto nota"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Alert"
+msgstr "Avviso"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Alert contrast"
+msgstr "Contrasto avviso"
+
+#: theme.json styles/dark.json
+msgctxt "Color name"
+msgid "Focus"
+msgstr "Focus"
+
+#: theme.json styles/dark.json
+msgctxt "Gradient name"
+msgid "Accent"
+msgstr "Accento"
+
+#: theme.json styles/dark.json
+msgctxt "Gradient name"
+msgid "Contrast"
+msgstr "Contrasto"
+
+#: theme.json styles/dark.json
+msgctxt "Gradient name"
+msgid "Base"
+msgstr "Base"
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Accent duotone"
+msgstr "Bicromia d'accento"
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Black and white duotone"
+msgstr "Bicromia bianco e nero"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Intestazione"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header with site logo"
+msgstr "Intestazione con logo del sito"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Mobile menu"
+msgstr "Menu mobile"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Piè pagina"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer with recent posts"
+msgstr "Piè pagina con gli ultimi post"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer with image"
+msgstr "Piè pagina con immagine"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single posts with table of contents"
+msgstr "Articoli singoli con tabella dei contenuti"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single posts with sidebar"
+msgstr "Articoli singoli con barra laterale"
+
+#: styles/blocks/heading.json
+msgctxt "Style variation name"
+msgid "Accent underline"
+msgstr "Sottolineatura d'accento"
+
+#: styles/blocks/paragraph-alert.json
+msgctxt "Style variation name"
+msgid "Alert"
+msgstr "Avviso"
+
+#: styles/blocks/paragraph-notice.json
+msgctxt "Style variation name"
+msgid "Notice"
+msgstr "Nota"
+
+#: styles/dark.json
+msgctxt "Style variation name"
+msgid "Dark theme"
+msgstr "Tema scuro"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Divelo Child"
+msgstr "Divelo Child"
+
+#. Description of the theme
+#: style.css
+msgid "Starter child theme for Divelo with Prism.js integration"
+msgstr "Tema child di partenza per Divelo con integrazione di Prism.js"
+
+#. Author of the theme
+#: style.css
+msgid "Marcello Surdi"
+msgstr "Marcello Surdi"
+
+#: classes/ChildThemeSetup.php:160
+msgid "Copy"
+msgstr "Copia"
+
+#: classes/ChildThemeSetup.php:161
+msgid "Copied!"
+msgstr "Copiato!"
+
+#: classes/ChildThemeSetup.php:162
+msgid "Press Ctrl+C to copy"
+msgstr "Premi Ctrl+C per copiare"
+
+#~ msgctxt "Pattern title"
+#~ msgid "Header"
+#~ msgstr "Intestazione"
+
+#~ msgid "Divelo Personal"
+#~ msgstr "Divelo Personal"
+
+#~ msgid "Personal child theme"
+#~ msgstr "Tema child personale"
+
+#~ msgctxt "Template part name"
+#~ msgid "Sidebar"
+#~ msgstr "Barra laterale"
+
+#~ msgctxt "Template part name"
+#~ msgid "Footer with search bar"
+#~ msgstr "Piè pagina con barra di ricerca"
+
+#~ msgctxt "Pattern title"
+#~ msgid "Extra footer info"
+#~ msgstr "Informazioni aggiuntive"
+
+#~ msgctxt "Block name"
+#~ msgid "Centered section"
+#~ msgstr "Sezione centrata"
+
+#~ msgid "Privacy policy"
+#~ msgstr "Informativa sulla Privacy"
+
+#~ msgid "Page not found"
+#~ msgstr "Pagina non trovata"
+
+#~ msgid "404 Not Found"
+#~ msgstr "Pagina 404"
+
+#, php-format
+#~ msgid "I have read and accept the <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a> *"
+#~ msgstr "Ho letto e accetto l'<a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">Informativa sulla Privacy</a> *"
+
+#~ msgid "You must accept the Privacy Policy to submit a comment"
+#~ msgstr "Devi accettare l'Informativa sulla Privacy per poter inviare un commento"
+
+#~ msgid "Go back"
+#~ msgstr "Torna indietro"
+
+#~ msgid "Privacy consent required"
+#~ msgstr "Consenso privacy richiesto"

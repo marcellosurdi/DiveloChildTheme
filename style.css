@@ -1,0 +1,29 @@
+/*
+Theme Name: Divelo Child
+Author: Marcello Surdi
+Description: Starter child theme for Divelo with Prism.js integration
+Template: divelo
+Requires at least: 7.0
+Tested up to: 7.2
+Requires PHP: 7.4
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: divelo-child
+Domain Path: /languages
+*/
+
+/* Logo */
+#header svg:hover [fill="#eae411"] {
+  fill: var(--wp--preset--color--dvl-accent-secondary);
+}
+
+/* Prism */
+div.code-toolbar > .toolbar > .toolbar-item > button {
+  background: var(--wp--preset--color--dvl-grey-300) !important;
+  color: var(--wp--preset--color--dvl-contrast) !important;
+  padding: var(--wp--preset--spacing--dvl-s) var(--wp--preset--spacing--dvl-m) !important;
+  text-transform: uppercase;
+  font-family: var(--wp--preset--font-family--dvl-oswald) !important;
+  cursor: pointer;
+}

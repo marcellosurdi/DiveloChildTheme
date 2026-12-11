@@ -1,0 +1,310 @@
+# Copyright (C) 2026 Marcello Surdi
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Divelo Child 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/divelo-child\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-11T11:32:24+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: divelo-child\n"
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Default"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Oswald"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Raleway"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Caption"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Secondary text"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Body"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading 3"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading 2"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading 1"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Editorial Heading"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Secondary accent"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Accent contrast"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Grey 100"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Grey 300"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Grey 500"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Grey 700"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Grey 900"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Notice"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Notice contrast"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Alert"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Alert contrast"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Focus"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Gradient name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Gradient name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Gradient name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Accent duotone"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Black and white duotone"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header with site logo"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Mobile menu"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer with recent posts"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer with image"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single posts with table of contents"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single posts with sidebar"
+msgstr ""
+
+#: styles/blocks/heading.json
+msgctxt "Style variation name"
+msgid "Accent underline"
+msgstr ""
+
+#: styles/blocks/paragraph-alert.json
+msgctxt "Style variation name"
+msgid "Alert"
+msgstr ""
+
+#: styles/blocks/paragraph-notice.json
+msgctxt "Style variation name"
+msgid "Notice"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Style variation name"
+msgid "Dark theme"
+msgstr ""
+
+#. Theme Name of the theme
+#: style.css
+msgid "Divelo Child"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Starter child theme for Divelo with Prism.js integration"
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Marcello Surdi"
+msgstr ""
+
+#: classes/ChildThemeSetup.php:160
+msgid "Copy"
+msgstr ""
+
+#: classes/ChildThemeSetup.php:161
+msgid "Copied!"
+msgstr ""
+
+#: classes/ChildThemeSetup.php:162
+msgid "Press Ctrl+C to copy"
+msgstr ""

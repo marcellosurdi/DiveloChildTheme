@@ -1,0 +1,20 @@
+{
+  "name": "divelo-child",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "postcss style.css -u cssnano --no-map -o style.min.css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "cssnano": "^8.0.10",
+    "esbuild": "^0.28.2",
+    "postcss": "^8.5.33",
+    "postcss-cli": "^12.0.0"
+  }
+}
