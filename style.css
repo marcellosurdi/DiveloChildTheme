@@ -13,11 +13,6 @@ Text Domain: divelo-child
 Domain Path: /languages
 */
 
-/* Logo */
-#header svg:hover [fill="#eae411"] {
-  fill: var(--wp--preset--color--dvl-accent-secondary);
-}
-
 /* Prism */
 div.code-toolbar > .toolbar > .toolbar-item > button {
   background: var(--wp--preset--color--dvl-grey-300) !important;
